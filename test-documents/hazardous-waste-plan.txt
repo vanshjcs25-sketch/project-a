@@ -1,0 +1,10 @@
+HAZARDOUS WASTE MANAGEMENT PLAN (DUMMY FOR TESTING)
+====================================================
+Company: Test Industries Pvt. Ltd.
+Waste Types: Used dye chemicals, Spent solvents
+Estimated Quantity: 50 kg/month
+Storage: Designated secured area with HDPE containers
+Disposal Method: Authorized recycler - M/s GreenWaste Pvt. Ltd. (Auth. No. GUJ-HW-456)
+Emergency Contact: Safety Officer - 9876543210
+Plan prepared by: Environmental Consultant
+Date: 2024-01-01

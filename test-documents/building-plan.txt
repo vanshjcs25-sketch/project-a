@@ -1,0 +1,10 @@
+BUILDING PLAN APPROVAL COPY (DUMMY FOR TESTING)
+================================================
+Approval No: SRT/BP/2020/1234
+Property: Plot No. 42, Industrial Area, Surat
+Owner: Test Industries Pvt. Ltd.
+Total Built-up Area: 3500 sq. meters
+Approved Use: Manufacturing / Industrial
+Approved by: Surat Municipal Corporation
+Date: 2020-08-15
+Architect: Ar. Vikram Shah (Reg. No. GUJ-ARK-789)

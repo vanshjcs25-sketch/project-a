@@ -1,0 +1,10 @@
+FIRE FIGHTING EQUIPMENT LIST (DUMMY FOR TESTING)
+=================================================
+1. CO2 Fire Extinguisher (4.5kg) - Qty: 10 - Location: Production Floor
+2. DCP Fire Extinguisher (5kg) - Qty: 8 - Location: Storage Area
+3. Automatic Fire Alarm System - Installed: Yes - Coverage: Full Building
+4. Sprinkler System - Installed: Yes - Coverage: Production Area
+5. Fire Hose Reel - Qty: 4 - Location: All Floors
+6. Emergency Exit Signs - Qty: 12 - Location: All Exits
+Last Inspection Date: 2023-12-01
+Inspector: Fire Safety Officer, Surat Fire Department

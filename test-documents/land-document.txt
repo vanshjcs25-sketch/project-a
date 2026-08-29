@@ -1,0 +1,9 @@
+LAND OWNERSHIP DOCUMENT (DUMMY FOR TESTING)
+============================================
+Survey No: 42/B
+Area: 5000 sq. meters
+Owner: Test Industries Pvt. Ltd.
+Location: Industrial Area, Surat, Gujarat - 395003
+Type: Lease Deed (30 years)
+Registration No: GUJ/SRT/2020/4521
+Date: 2020-06-01

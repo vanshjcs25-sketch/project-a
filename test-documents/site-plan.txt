@@ -1,0 +1,8 @@
+SITE PLAN DOCUMENT (DUMMY FOR TESTING)
+=======================================
+Company: Test Industries Pvt. Ltd.
+Location: Plot No. 42, Industrial Area, Surat, Gujarat
+Area: 5000 sq. meters
+Building Layout: Ground floor - Production, First floor - Admin
+ETP Location: Back of plot, 500 sq. meters
+Date: 2024-01-01

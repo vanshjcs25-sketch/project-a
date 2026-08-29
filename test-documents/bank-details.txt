@@ -1,0 +1,8 @@
+BANK ACCOUNT DETAILS (DUMMY FOR TESTING)
+=========================================
+Account Name: Test Industries Pvt. Ltd.
+Bank: State Bank of India
+Branch: Industrial Area, Surat
+Account Number: 38291047562
+IFSC Code: SBIN0003421
+Account Type: Current

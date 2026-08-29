@@ -1,0 +1,8 @@
+EFFLUENT TREATMENT PLANT DESIGN (DUMMY FOR TESTING)
+=====================================================
+Plant Capacity: 1000 Liters/day
+Treatment Stages: Primary, Secondary, Tertiary
+ETP Type: Activated Sludge Process
+Outlet Standards: BOD < 30 mg/L, COD < 250 mg/L
+ZLD Compliance: Yes
+Designed by: Env. Engineer R. Sharma (Reg. No. ENV-1234)

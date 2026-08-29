@@ -1,0 +1,13 @@
+EMPLOYEE LIST (DUMMY FOR TESTING)
+==================================
+Total Employees: 25
+
+1. Rajesh Kumar - Manager - Salary: Rs. 45,000/month
+2. Priya Sharma - Supervisor - Salary: Rs. 28,000/month
+3. Amit Patel - Operator - Salary: Rs. 18,000/month
+4. Sunita Verma - Operator - Salary: Rs. 17,500/month
+5. Mohan Das - Technician - Salary: Rs. 22,000/month
+... (20 more workers)
+
+Prepared by: HR Department
+Date: 2024-01-01
