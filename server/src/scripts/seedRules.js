@@ -318,26 +318,31 @@ const schemes = [
 
 const seedDatabase = async () => {
   try {
-    await connectDB();
-    
     // Clear existing rules and schemes
     await Rule.deleteMany({});
     await GovernmentScheme.deleteMany({});
-    
+
     // Insert rules
     await Rule.insertMany(rules);
     console.log(`✅ Inserted ${rules.length} rules`);
-    
+
     // Insert schemes
     await GovernmentScheme.insertMany(schemes);
     console.log(`✅ Inserted ${schemes.length} government schemes`);
-    
+
     console.log('🎉 Database seeded successfully!');
-    process.exit(0);
   } catch (error) {
-    console.error('Seeding failed:', error);
-    process.exit(1);
+    console.error('Seeding failed:', error.message);
+    throw error;
   }
 };
 
-seedDatabase();
+// Only run directly if called as a script: node src/scripts/seedRules.js
+if (require.main === module) {
+  connectDB()
+    .then(seedDatabase)
+    .then(() => process.exit(0))
+    .catch(e => { console.error(e); process.exit(1); });
+}
+
+module.exports = { seedDatabase };
